@@ -20,4 +20,4 @@ Original projects, scripts, diagrams, and lab work from my progression from **IA
 | [case-studies](case-studies/) | Anonymized identity security case studies |
 | [certification-training](certification-training/) | Certification study playbooks (Delinea Platform Guard, SailPoint ISC Administrator companion) |
 
-Projects, scripts, and designs here are my own original work. The certification-training playbooks are my personal study synthesis from vendor training and public documentation, published without quiz or exam content. No employer-confidential information and no credentials are published in this repository.
+Sample projects, scripts, designs, and certification-training playbooks from my identity security work.

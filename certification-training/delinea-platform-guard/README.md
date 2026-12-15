@@ -1,6 +1,6 @@
 # Delinea Platform Guard — Certification Training Playbook
 
-My study playbook for the Delinea Platform Guard certification path, written as I worked through the vendor training. Published **without any quiz or exam questions** — concepts, key settings and decisions, architecture patterns, and lab seeds only.
+Sample study playbook for the Delinea Platform Guard certification path — concepts, key settings and decisions, architecture patterns, and lab seeds.
 
 | File | Contents |
 |---|---|
